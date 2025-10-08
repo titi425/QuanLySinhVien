@@ -1,0 +1,40 @@
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.AssemblyReference.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.dangky.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.dangnhap.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.danhsachsinhvien.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.main.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.Resources.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.GenerateResource.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.CoreCompileInputs.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\bin\Debug\quản lý sinh viên.exe.config
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\bin\Debug\quản lý sinh viên.exe
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\bin\Debug\quản lý sinh viên.pdb
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\bin\Debug\quản lý sinh viên.xml
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản lý sinh viên.exe
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản lý sinh viên.xml
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản lý sinh viên.pdb
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.themsinhvien.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.suathongtin.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\bin\Debug\quản lý sinh viên.exe.config
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\bin\Debug\quản lý sinh viên.exe
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\bin\Debug\quản lý sinh viên.pdb
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\bin\Debug\quản lý sinh viên.xml
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.AssemblyReference.cache
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.exe.config
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.dangky.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.dangnhap.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.danhsachsinhvien.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.main.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.Resources.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.suathongtin.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản_lý_sinh_viên.themsinhvien.resources
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.GenerateResource.cache
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.CoreCompileInputs.cache
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.exe
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.xml
+C:\Users\nduch\Downloads\drive-download-20251003T120500Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.pdb
+C:\Users\congt\Downloads\quản lý sinh viên-20251008T143838Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.vbproj.AssemblyReference.cache
+C:\Users\congt\Downloads\quản lý sinh viên-20251008T143838Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.exe.config
+C:\Users\congt\Downloads\quản lý sinh viên-20251008T143838Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.exe
+C:\Users\congt\Downloads\quản lý sinh viên-20251008T143838Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.xml
+C:\Users\congt\Downloads\quản lý sinh viên-20251008T143838Z-1-001\quản lý sinh viên\obj\Debug\quản lý sinh viên.pdb
